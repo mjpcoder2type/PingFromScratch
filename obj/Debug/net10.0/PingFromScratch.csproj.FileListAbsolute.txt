@@ -1,0 +1,14 @@
+/home/mpeters/prog/CSharp/OneCSharpPingTool/PingFromScratch/bin/Debug/net10.0/PingFromScratch
+/home/mpeters/prog/CSharp/OneCSharpPingTool/PingFromScratch/bin/Debug/net10.0/PingFromScratch.deps.json
+/home/mpeters/prog/CSharp/OneCSharpPingTool/PingFromScratch/bin/Debug/net10.0/PingFromScratch.runtimeconfig.json
+/home/mpeters/prog/CSharp/OneCSharpPingTool/PingFromScratch/bin/Debug/net10.0/PingFromScratch.dll
+/home/mpeters/prog/CSharp/OneCSharpPingTool/PingFromScratch/bin/Debug/net10.0/PingFromScratch.pdb
+/home/mpeters/prog/CSharp/OneCSharpPingTool/PingFromScratch/obj/Debug/net10.0/PingFromScratch.GeneratedMSBuildEditorConfig.editorconfig
+/home/mpeters/prog/CSharp/OneCSharpPingTool/PingFromScratch/obj/Debug/net10.0/PingFromScratch.AssemblyInfoInputs.cache
+/home/mpeters/prog/CSharp/OneCSharpPingTool/PingFromScratch/obj/Debug/net10.0/PingFromScratch.AssemblyInfo.cs
+/home/mpeters/prog/CSharp/OneCSharpPingTool/PingFromScratch/obj/Debug/net10.0/PingFromScratch.csproj.CoreCompileInputs.cache
+/home/mpeters/prog/CSharp/OneCSharpPingTool/PingFromScratch/obj/Debug/net10.0/PingFromScratch.dll
+/home/mpeters/prog/CSharp/OneCSharpPingTool/PingFromScratch/obj/Debug/net10.0/refint/PingFromScratch.dll
+/home/mpeters/prog/CSharp/OneCSharpPingTool/PingFromScratch/obj/Debug/net10.0/PingFromScratch.pdb
+/home/mpeters/prog/CSharp/OneCSharpPingTool/PingFromScratch/obj/Debug/net10.0/PingFromScratch.genruntimeconfig.cache
+/home/mpeters/prog/CSharp/OneCSharpPingTool/PingFromScratch/obj/Debug/net10.0/ref/PingFromScratch.dll
